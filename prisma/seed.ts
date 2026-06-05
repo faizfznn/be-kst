@@ -142,9 +142,37 @@ const entries: Array<{
     data: {
       typeName: "table",
       items: [
-        { id: "ngijo-ti-1", ...common, namaProyek: "Biomass Circular Recovery", idProyek: "KST-2024-001", kepalaRiset: "Dr. Aris Sudarsono", domain: "Waste Management", trlLevel: 7, trlLabel: "Demonstration Stage" },
-        { id: "ngijo-ti-2", ...common, month: "April", namaProyek: "Solar-Powered Water Purification", idProyek: "KST-2024-002", kepalaRiset: "Eng. Maya Santoso", domain: "Clean Water Technology", trlLevel: 5, trlLabel: "Prototype Development" },
-        { id: "ngijo-ti-3", ...common, namaProyek: "AI-Driven Crop Monitoring", idProyek: "KST-2024-003", kepalaRiset: "Dr. Raden Wijaya", domain: "Agricultural Tech", trlLevel: 6, trlLabel: "Pilot Testing" },
+        {
+          id: "ngijo-ti-1",
+          ...common,
+          namaProyek: "Biomass Circular Recovery",
+          idProyek: "KST-2024-001",
+          kepalaRiset: "Dr. Aris Sudarsono",
+          domain: "Waste Management",
+          trlLevel: 7,
+          trlLabel: "Demonstration Stage",
+        },
+        {
+          id: "ngijo-ti-2",
+          ...common,
+          month: "April",
+          namaProyek: "Solar-Powered Water Purification",
+          idProyek: "KST-2024-002",
+          kepalaRiset: "Eng. Maya Santoso",
+          domain: "Clean Water Technology",
+          trlLevel: 5,
+          trlLabel: "Prototype Development",
+        },
+        {
+          id: "ngijo-ti-3",
+          ...common,
+          namaProyek: "AI-Driven Crop Monitoring",
+          idProyek: "KST-2024-003",
+          kepalaRiset: "Dr. Raden Wijaya",
+          domain: "Agricultural Tech",
+          trlLevel: 6,
+          trlLabel: "Pilot Testing",
+        },
       ],
     },
   },
@@ -164,7 +192,12 @@ const entries: Array<{
     description: "Siklus hidup air.",
     dataType: { typeName: "table" },
     operations: ["read"],
-    data: { items: [{ name: "Daur Ulang", value: 14200, fill: "#27A376" }, { name: "Sumber Segar", value: 6700, fill: "#3B82F6" }] },
+    data: {
+      items: [
+        { name: "Daur Ulang", value: 14200, fill: "#27A376" },
+        { name: "Sumber Segar", value: 6700, fill: "#3B82F6" },
+      ],
+    },
   },
   {
     kstIdentifier: "ngijo",
@@ -173,7 +206,14 @@ const entries: Array<{
     description: "Metrik limbah mingguan.",
     dataType: { typeName: "timeSeries" },
     operations: ["read"],
-    data: { typeName: "timeSeries", value: [{ day: "Senin", mendatang: 8, diproses: 5 }, { day: "Selasa", mendatang: 10, diproses: 7 }, { day: "Rabu", mendatang: 6, diproses: 4 }] },
+    data: {
+      typeName: "timeSeries",
+      value: [
+        { day: "Senin", mendatang: 8, diproses: 5 },
+        { day: "Selasa", mendatang: 10, diproses: 7 },
+        { day: "Rabu", mendatang: 6, diproses: 4 },
+      ],
+    },
   },
   {
     kstIdentifier: "ngijo",
@@ -182,7 +222,14 @@ const entries: Array<{
     description: "Dinamika energi.",
     dataType: { typeName: "timeSeries" },
     operations: ["read"],
-    data: { typeName: "timeSeries", value: [{ month: "Jan", daya: 400, konsumsi: 300 }, { month: "Feb", daya: 500, konsumsi: 350 }, { month: "Mar", daya: 550, konsumsi: 420 }] },
+    data: {
+      typeName: "timeSeries",
+      value: [
+        { month: "Jan", daya: 400, konsumsi: 300 },
+        { month: "Feb", daya: 500, konsumsi: 350 },
+        { month: "Mar", daya: 550, konsumsi: 420 },
+      ],
+    },
   },
   {
     kstIdentifier: "ngijo",
@@ -191,7 +238,15 @@ const entries: Array<{
     description: "Total energi terbarukan per sumber.",
     dataType: { typeName: "table" },
     operations: ["read"],
-    data: { total: 1284.5, unit: "MWh", items: [{ label: "Solar Array", value: 742 }, { label: "Wind Turbines", value: 310 }, { label: "Biomass", value: 232 }] },
+    data: {
+      total: 1284.5,
+      unit: "MWh",
+      items: [
+        { label: "Solar Array", value: 742 },
+        { label: "Wind Turbines", value: 310 },
+        { label: "Biomass", value: 232 },
+      ],
+    },
   },
   {
     kstIdentifier: "ngijo",
@@ -199,11 +254,38 @@ const entries: Array<{
     name: "Sensors",
     description: "Real-time sensor feed.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "sensor-1", ...common, lokasi: "North Solar Grid A-12", tipe: "Photovoltaic Output", baca: "428.4 kW", status: "Optimal", tren: "up" },
-      { id: "sensor-2", ...common, lokasi: "Western Water Rec. Station", tipe: "Flow Rate Monitor", baca: "12.5 L/sec", status: "Optimal", tren: "up" },
-      { id: "sensor-3", ...common, lokasi: "East Wind Corridor T-7", tipe: "Turbine RPM Sensor", baca: "1,842 RPM", status: "Warning", tren: "down" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "sensor-1",
+          ...common,
+          lokasi: "North Solar Grid A-12",
+          tipe: "Photovoltaic Output",
+          baca: "428.4 kW",
+          status: "Optimal",
+          tren: "up",
+        },
+        {
+          id: "sensor-2",
+          ...common,
+          lokasi: "Western Water Rec. Station",
+          tipe: "Flow Rate Monitor",
+          baca: "12.5 L/sec",
+          status: "Optimal",
+          tren: "up",
+        },
+        {
+          id: "sensor-3",
+          ...common,
+          lokasi: "East Wind Corridor T-7",
+          tipe: "Turbine RPM Sensor",
+          baca: "1,842 RPM",
+          status: "Warning",
+          tren: "down",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "cangar",
@@ -220,10 +302,47 @@ const entries: Array<{
     name: "Stok Opname",
     description: "Inventori barang Cangar.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "stok-1", ...common, name: "Kentang Granola", satuan: "Kg", stockAwal: 500, retur: 10, keteranganRetur: "Kualitas tidak sesuai", stockAkhir: 650, stockFisik: 635, selisih: -5, keteranganSelisih: "Selisih perhitungan", barangMasuk: [50,60,70,50,60,30,30], barangKeluar: [50,60,70,50,60,30,30], totalMasuk: 500, totalKeluar: 200, total: 500 },
-      { id: "stok-2", ...common, name: "Stroberi", satuan: "Kg", stockAwal: 600, retur: 12, keteranganRetur: "Sebagian busuk", stockAkhir: 720, stockFisik: 710, selisih: -10, keteranganSelisih: "Selisih timbang", barangMasuk: [60,70,80,55,65,35,40], barangKeluar: [40,50,60,45,55,30,35], totalMasuk: 600, totalKeluar: 315, total: 600 },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "stok-1",
+          ...common,
+          name: "Kentang Granola",
+          satuan: "Kg",
+          stockAwal: 500,
+          retur: 10,
+          keteranganRetur: "Kualitas tidak sesuai",
+          stockAkhir: 650,
+          stockFisik: 635,
+          selisih: -5,
+          keteranganSelisih: "Selisih perhitungan",
+          barangMasuk: [50, 60, 70, 50, 60, 30, 30],
+          barangKeluar: [50, 60, 70, 50, 60, 30, 30],
+          totalMasuk: 500,
+          totalKeluar: 200,
+          total: 500,
+        },
+        {
+          id: "stok-2",
+          ...common,
+          name: "Stroberi",
+          satuan: "Kg",
+          stockAwal: 600,
+          retur: 12,
+          keteranganRetur: "Sebagian busuk",
+          stockAkhir: 720,
+          stockFisik: 710,
+          selisih: -10,
+          keteranganSelisih: "Selisih timbang",
+          barangMasuk: [60, 70, 80, 55, 65, 35, 40],
+          barangKeluar: [40, 50, 60, 45, 55, 30, 35],
+          totalMasuk: 600,
+          totalKeluar: 315,
+          total: 600,
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "cangar",
@@ -232,7 +351,14 @@ const entries: Array<{
     description: "Ringkasan reservasi ATP.",
     dataType: { typeName: "table" },
     operations: ["read"],
-    data: { total_booking: 10, total_booking_trend: 12.5, total_pendapatan: 1800000, total_pendapatan_trend: -20, lunas: 6, belum_lunas: 4 },
+    data: {
+      total_booking: 10,
+      total_booking_trend: 12.5,
+      total_pendapatan: 1800000,
+      total_pendapatan_trend: -20,
+      lunas: 6,
+      belum_lunas: 4,
+    },
   },
   {
     kstIdentifier: "cangar",
@@ -240,11 +366,47 @@ const entries: Array<{
     name: "Reservasi Booklist ATP",
     description: "Data reservasi wisata Cangar.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "res-1", ...common, nama: "Ahmad Rizki", checkIn: "2026-05-01", checkOut: "2026-05-03", tipe: "Glamping Deluxe", noUnit: "Deluxe 3", harga: "Rp 1.500.000", status: "Lunas", keterangan: "Transfer Bank" },
-      { id: "res-2", ...common, nama: "Siti Nurhaliza", checkIn: "2026-05-02", checkOut: "2026-05-06", tipe: "Villa Family", noUnit: "Villa 5", harga: "Rp 2.800.000", status: "Lunas", keterangan: "Kartu Kredit" },
-      { id: "res-3", ...common, nama: "Budi Santoso", checkIn: "2026-05-03", checkOut: "2026-05-04", tipe: "Camping Ground", noUnit: "Tenda Standard", harga: "Rp 500.000", status: "Belum Lunas", keterangan: "Cash" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "res-1",
+          ...common,
+          nama: "Ahmad Rizki",
+          checkIn: "2026-05-01",
+          checkOut: "2026-05-03",
+          tipe: "Glamping Deluxe",
+          noUnit: "Deluxe 3",
+          harga: "Rp 1.500.000",
+          status: "Lunas",
+          keterangan: "Transfer Bank",
+        },
+        {
+          id: "res-2",
+          ...common,
+          nama: "Siti Nurhaliza",
+          checkIn: "2026-05-02",
+          checkOut: "2026-05-06",
+          tipe: "Villa Family",
+          noUnit: "Villa 5",
+          harga: "Rp 2.800.000",
+          status: "Lunas",
+          keterangan: "Kartu Kredit",
+        },
+        {
+          id: "res-3",
+          ...common,
+          nama: "Budi Santoso",
+          checkIn: "2026-05-03",
+          checkOut: "2026-05-04",
+          tipe: "Camping Ground",
+          noUnit: "Tenda Standard",
+          harga: "Rp 500.000",
+          status: "Belum Lunas",
+          keterangan: "Cash",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "cangar",
@@ -252,10 +414,33 @@ const entries: Array<{
     name: "Pelanggan Booklist ATP",
     description: "Data pelanggan wisata Cangar.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "pel-1", ...common, nama: "Ahmad Rizki", domisili: "Malang, Jawa Timur", kontak: "08123456890", jumlahTamu: 4, harga: "Rp 1.500.000", status: "Lunas", keterangan: "Transfer Bank" },
-      { id: "pel-2", ...common, nama: "Siti Nurhaliza", domisili: "Surabaya, Jawa Timur", kontak: "08234567901", jumlahTamu: 5, harga: "Rp 2.800.000", status: "Lunas", keterangan: "Kartu Kredit" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "pel-1",
+          ...common,
+          nama: "Ahmad Rizki",
+          domisili: "Malang, Jawa Timur",
+          kontak: "08123456890",
+          jumlahTamu: 4,
+          harga: "Rp 1.500.000",
+          status: "Lunas",
+          keterangan: "Transfer Bank",
+        },
+        {
+          id: "pel-2",
+          ...common,
+          nama: "Siti Nurhaliza",
+          domisili: "Surabaya, Jawa Timur",
+          kontak: "08234567901",
+          jumlahTamu: 5,
+          harga: "Rp 2.800.000",
+          status: "Lunas",
+          keterangan: "Kartu Kredit",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "jatikerto",
@@ -263,10 +448,33 @@ const entries: Array<{
     name: "Pertanian",
     description: "Data komoditas pertanian.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "pert-1", ...common, nama: "Melon Golden Aroma", proyeksiPanen: 1500, satuan: "Kg", luasUsaha: "500 m2", masaTanamBulan: 3, masaTanamTahun: "4 Kali", keterangan: "Keterangan" },
-      { id: "pert-2", ...common, nama: "Apple Fuji", proyeksiPanen: 1200, satuan: "Kg", luasUsaha: "600 m2", masaTanamBulan: 5, masaTanamTahun: "3 Kali", keterangan: "Segar dan renyah" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "pert-1",
+          ...common,
+          nama: "Melon Golden Aroma",
+          proyeksiPanen: 1500,
+          satuan: "Kg",
+          luasUsaha: "500 m2",
+          masaTanamBulan: 3,
+          masaTanamTahun: "4 Kali",
+          keterangan: "Keterangan",
+        },
+        {
+          id: "pert-2",
+          ...common,
+          nama: "Apple Fuji",
+          proyeksiPanen: 1200,
+          satuan: "Kg",
+          luasUsaha: "600 m2",
+          masaTanamBulan: 5,
+          masaTanamTahun: "3 Kali",
+          keterangan: "Segar dan renyah",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "jatikerto",
@@ -274,10 +482,33 @@ const entries: Array<{
     name: "Peternakan",
     description: "Data komoditas peternakan.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "pet-1", ...common, namaKomoditas: "Sapi", jumlah: 1500, satuan: "Ekor", luasUsaha: "700 m2", ketersediaanBulan: 1, ketersediaanTahun: "1 Kali", keterangan: "Keterangan" },
-      { id: "pet-2", ...common, namaKomoditas: "Kambing", jumlah: 800, satuan: "Ekor", luasUsaha: "400 m2", ketersediaanBulan: 2, ketersediaanTahun: "2 Kali", keterangan: "Rutin setiap pagi" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "pet-1",
+          ...common,
+          namaKomoditas: "Sapi",
+          jumlah: 1500,
+          satuan: "Ekor",
+          luasUsaha: "700 m2",
+          ketersediaanBulan: 1,
+          ketersediaanTahun: "1 Kali",
+          keterangan: "Keterangan",
+        },
+        {
+          id: "pet-2",
+          ...common,
+          namaKomoditas: "Kambing",
+          jumlah: 800,
+          satuan: "Ekor",
+          luasUsaha: "400 m2",
+          ketersediaanBulan: 2,
+          ketersediaanTahun: "2 Kali",
+          keterangan: "Rutin setiap pagi",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "jatikerto",
@@ -285,10 +516,31 @@ const entries: Array<{
     name: "Konservasi",
     description: "Data konservasi hewan dan tumbuhan.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "kon-1", ...common, view: "konservasi-hewan", namaKomoditas: "Rusa Totol", foto: "https://images.unsplash.com/photo-1484406566174-9da000fda645?w=300&h=160&fit=crop", jumlah: 8, satuan: "Ekor", keterangan: "Keterangan dari hewan dan gambar" },
-      { id: "kon-2", ...common, view: "konservasi-tumbuhan", namaKomoditas: "Anggrek Bulan", foto: "https://images.unsplash.com/photo-1566907225470-b77b78824271?w=300&h=160&fit=crop", jumlah: 35, satuan: "Pohon", keterangan: "Tanaman konservasi" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "kon-1",
+          ...common,
+          view: "konservasi-hewan",
+          namaKomoditas: "Rusa Totol",
+          foto: "https://images.unsplash.com/photo-1484406566174-9da000fda645?w=300&h=160&fit=crop",
+          jumlah: 8,
+          satuan: "Ekor",
+          keterangan: "Keterangan dari hewan dan gambar",
+        },
+        {
+          id: "kon-2",
+          ...common,
+          view: "konservasi-tumbuhan",
+          namaKomoditas: "Anggrek Bulan",
+          foto: "https://images.unsplash.com/photo-1566907225470-b77b78824271?w=300&h=160&fit=crop",
+          jumlah: 35,
+          satuan: "Pohon",
+          keterangan: "Tanaman konservasi",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "jatikerto",
@@ -296,10 +548,33 @@ const entries: Array<{
     name: "Pelayanan Akademik",
     description: "Data mahasiswa penelitian.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "akd-1", ...common, namaMahasiswa: "Mahasiswa 1", dosenPembimbing: "Dr. Dosen Pembimbing", programStudi: "Teknik Informatika", mulai: "Desember", selesai: "Januari", luasan: "150 m2", judulPenelitian: "Judul penelitian panjang" },
-      { id: "akd-2", ...common, namaMahasiswa: "Mahasiswa 2", dosenPembimbing: "Dosen Pembimbing 2", programStudi: "Sistem Informasi", mulai: "Januari", selesai: "Februari", luasan: "200 m2", judulPenelitian: "Analisis Efektivitas Metode Baru" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "akd-1",
+          ...common,
+          namaMahasiswa: "Mahasiswa 1",
+          dosenPembimbing: "Dr. Dosen Pembimbing",
+          programStudi: "Teknik Informatika",
+          mulai: "Desember",
+          selesai: "Januari",
+          luasan: "150 m2",
+          judulPenelitian: "Judul penelitian panjang",
+        },
+        {
+          id: "akd-2",
+          ...common,
+          namaMahasiswa: "Mahasiswa 2",
+          dosenPembimbing: "Dosen Pembimbing 2",
+          programStudi: "Sistem Informasi",
+          mulai: "Januari",
+          selesai: "Februari",
+          luasan: "200 m2",
+          judulPenelitian: "Analisis Efektivitas Metode Baru",
+        },
+      ],
+    },
   },
   {
     kstIdentifier: "jatikerto",
@@ -307,17 +582,38 @@ const entries: Array<{
     name: "Kemitraan",
     description: "Data mitra kerja sama.",
     dataType: { typeName: "table" },
-    data: { typeName: "table", items: [
-      { id: "mitra-1", ...common, mitra: "PT Teknologi Informasi dan Inovasi Digital Nusantara", bidangKerjasama: "Pengembangan Sistem Informasi Pertanian Cerdas", jangkaWaktuKontrak: "8 Mei 2026 - 8 Mei 2027", keterangan: "-" },
-      { id: "mitra-2", ...common, mitra: "CV Agro Sejahtera Mandiri", bidangKerjasama: "Pertanian", jangkaWaktuKontrak: "15 Juni 2026 - 15 Juni 2027", keterangan: "-" },
-    ] },
+    data: {
+      typeName: "table",
+      items: [
+        {
+          id: "mitra-1",
+          ...common,
+          mitra: "PT Teknologi Informasi dan Inovasi Digital Nusantara",
+          bidangKerjasama: "Pengembangan Sistem Informasi Pertanian Cerdas",
+          jangkaWaktuKontrak: "8 Mei 2026 - 8 Mei 2027",
+          keterangan: "-",
+        },
+        {
+          id: "mitra-2",
+          ...common,
+          mitra: "CV Agro Sejahtera Mandiri",
+          bidangKerjasama: "Pertanian",
+          jangkaWaktuKontrak: "15 Juni 2026 - 15 Juni 2027",
+          keterangan: "-",
+        },
+      ],
+    },
   },
 ];
 
 function buildContract(kstIdentifier: KstIdentifier) {
   const filtered = entries.filter((entry) => entry.kstIdentifier === kstIdentifier);
   const categoryName =
-    kstIdentifier === "ngijo" ? "KST Ngijo" : kstIdentifier === "cangar" ? "KST Cangar" : "KST Jatikerto";
+    kstIdentifier === "ngijo"
+      ? "KST Ngijo"
+      : kstIdentifier === "cangar"
+        ? "KST Cangar"
+        : "KST Jatikerto";
   return {
     version: "0.0.1",
     contract: [
